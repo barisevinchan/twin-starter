@@ -1,0 +1,6 @@
+name: twin
+version: "1.0"
+profile: twin
+models:
+  twin:
+    +materialized: table

@@ -1,0 +1,7 @@
+warehouse/*.duckdb*
+target/
+logs/
+.venv/
+__pycache__/
+exam_*.json
+.user.yml

@@ -1,0 +1,19 @@
+sources:
+  - name: raw
+    schema: main
+    tables:
+      - name: raw_marketing
+
+models:
+  - name: fct_channel_week
+    description: Bir satır = bir kanalın bir haftası
+    columns:
+      - name: spend
+        data_tests: [not_null]
+      - name: revenue
+        data_tests: [not_null]
+      - name: channel
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [search, social, email]

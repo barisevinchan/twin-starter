@@ -1,0 +1,6 @@
+twin:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: warehouse/twin.duckdb
